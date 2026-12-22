@@ -1,18 +1,48 @@
 # Contributing
 
 ## Local setup
-> TODO: fill in once the React/Vite scaffold exists (Epic 4).
+
+Install the Node version in `package.json` under `engines`, then:
+
+```
+npm ci
+npm run dev
+```
+
+If PowerShell says running scripts is disabled, type `npm.cmd` instead of `npm`.
+
+In VS Code, Run and Debug has **App** and **Tests** entries, both with breakpoints.
+
+`.env.development` points the app at a local API. A production build needs the address set, e.g. in PowerShell:
+
+```powershell
+$env:VITE_API_BASE_URL = "https://api.dev.steelledger.app"
+npm run build
+```
+
+## Checks
+
+```
+npm run format
+npm run lint
+npm run typecheck
+npm test
+```
 
 ## Branch naming
-`type/short-description`, e.g. `feat/loan-request-form`.
+
+One branch per Jira ticket, named after the key (e.g. `TSL-48`). Small changes with no ticket use `type/short-description`, e.g. `fix/broken-link`.
 
 ## Commits
-`TSL-123 short summary`.
+
+One squashed commit per ticket: `TSL-123 Past-tense summary`. Small changes with no ticket get a past-tense title only.
 
 ## Pull requests
-- Fill out the PR template
-- `main` is protected, CI must pass before merge
-- New architecturally-significant decision? Add an ADR to `/docs/adr`, don't just describe it in a PR
+
+- Fill out the PR template.
+- `main` is protected.
+- New architecturally significant decision? Add an ADR to [`docs/adr`](docs/adr), don't only describe it in a PR.
 
 ## Review
-Solo for now, self-review before merge, required by branch protection.
+
+Solo for now: self-review before merge. [CODEOWNERS](CODEOWNERS) requests review automatically once a second contributor joins.
