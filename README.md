@@ -1,15 +1,12 @@
 # steel-ledger-web
+
 No phone pockets, no problem
 
-# architecture
-```mermaid
-graph TD
-    iOS[iOS App - SwiftUI] -->|REST| API[Vapor API]
-    Web[Web App - React] -->|REST| API
-    API --> DB[(Postgres - RDS)]
-    API --> S3[S3 - Equipment/Kit Photos]
-    API --> Secrets[Secrets Manager]
-    API -->|hosted on| AppRunner[App Runner]
-    CloudFront[CloudFront] --> S3
-    CloudFront --> Web
-```
+The web client for The Steel Ledger, a portal for an armored combat team.
+
+**Stack:** React · Vite · TypeScript · React Router · Vitest · Oxlint · Prettier
+
+- [Run it locally](CONTRIBUTING.md#local-setup)
+- [What the project is and how the repos fit together](https://github.com/joncripe/steel-ledger-infra/blob/main/docs/scope.md)
+- [Architecture diagram](https://github.com/joncripe/steel-ledger-infra#the-plan)
+- [Decisions](docs/adr/)
