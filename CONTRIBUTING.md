@@ -51,7 +51,7 @@ One squashed commit per ticket: `TSL-123 Past-tense summary`. Small changes with
 ## Pull requests
 
 - Fill out the PR template.
-- `main` is protected.
+- `main` is protected, and CI must pass before merging.
 - New architecturally significant decision? Add an ADR to [`docs/adr`](docs/adr), don't only describe it in a PR.
 
 ## Review
