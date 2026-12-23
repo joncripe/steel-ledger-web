@@ -29,6 +29,17 @@ npm run typecheck
 npm test
 ```
 
+## Deploys
+
+Merging to `main` deploys to [dev](https://dev.steelledger.app). For anything else, use Actions → CI → Run workflow:
+
+- **dev** accepts any branch. The next merge to `main` replaces it.
+- **stage** and **prod** only accept `main`, and get its latest commit.
+
+Re-running an old run deploys that run's commit again.
+
+To roll back, revert on `main` and deploy again.
+
 ## Branch naming
 
 One branch per Jira ticket, named after the key (e.g. `TSL-48`). Small changes with no ticket use `type/short-description`, e.g. `fix/broken-link`.
