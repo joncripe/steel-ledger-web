@@ -27,6 +27,10 @@ export default defineConfig(({ command, mode }) => {
       // React Testing Library only cleans up between tests if afterEach is global.
       globals: true,
       unstubGlobals: true,
+      coverage: {
+        include: ["src/**/*.{ts,tsx}"],
+        reporter: ["text", "json-summary"],
+      },
     },
   };
 });
