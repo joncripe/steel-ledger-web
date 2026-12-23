@@ -7,6 +7,8 @@ No phone pockets, no problem
 
 The web client for The Steel Ledger, a portal for an armored combat team.
 
+**Live:** [steelledger.app](https://steelledger.app) · [stage](https://stage.steelledger.app) · [dev](https://dev.steelledger.app)
+
 **Stack:** React · Vite · TypeScript · React Router · Vitest · Oxlint · Prettier
 
 - [Run it locally](CONTRIBUTING.md#local-setup)
