@@ -1,0 +1,20 @@
+# The review itself (prompt, model, spending cap) lives in steel-ledger-infra.
+# It is called from main, not a pinned SHA, so a change there applies to every repo.
+name: Claude review
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, ready_for_review]
+    paths-ignore: ["**/*.md"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  claude:
+    name: claude
+    uses: joncripe/steel-ledger-infra/.github/workflows/claude-review.yml@main
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
