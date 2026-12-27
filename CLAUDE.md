@@ -19,3 +19,4 @@ The web client for **The Steel Ledger**: React, Vite and TypeScript, served as s
 - `VITE_*` values end up in the public bundle. Never put a secret in one.
 - The hosted site's Content-Security-Policy is set in `steel-ledger-infra` (`modules/static-site`). It blocks inline scripts, `<style>` tags, `data:` URIs and requests to other hosts, and none of that shows up in local dev.
 - Sign-in is Google first and runs through the API, not a provider SDK in this app.
+- Pin GitHub Actions to a full commit SHA, with the version in a comment.
