@@ -22,6 +22,8 @@ graph LR
     Web -->|REST| API[Steel Ledger API]
 ```
 
+Built so far: a landing page, the API client, and deploys to every env. Google sign-in is next.
+
 ## How changes ship
 
 PR → checks → merge to main → dev deploys → click to promote stage / prod
