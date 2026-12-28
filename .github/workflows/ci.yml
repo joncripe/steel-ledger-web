@@ -33,10 +33,7 @@ jobs:
           node-version-file: package.json
           cache: npm
       - run: npm ci
-      - run: npm run lint
-      - run: npm run format:check
-      - run: npm run typecheck
-      - run: npm run test:coverage
+      - run: npm run check
       - run: npm run build
         env:
           VITE_API_BASE_URL: ${{ inputs.environment == 'prod' && 'https://api.steelledger.app' || format('https://api.{0}.steelledger.app', inputs.environment || 'dev') }}

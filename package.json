@@ -11,6 +11,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:coverage",
     "lint": "oxlint --deny-warnings",
     "format": "prettier --write . !.github/PULL_REQUEST_TEMPLATE.md",
     "format:check": "prettier --check . !.github/PULL_REQUEST_TEMPLATE.md",

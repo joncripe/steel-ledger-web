@@ -20,15 +20,6 @@ $env:VITE_API_BASE_URL = "https://api.dev.steelledger.app"
 npm run build
 ```
 
-## Checks
-
-```
-npm run format
-npm run lint
-npm run typecheck
-npm test
-```
-
 ## Deploys
 
 Merging to `main` deploys to [dev](https://dev.steelledger.app). For anything else, use Actions → CI → Run workflow:
@@ -50,6 +41,7 @@ One squashed commit per ticket: `TSL-123 Past-tense summary`. Small changes with
 
 ## Pull requests
 
+- Before pushing, run `npm run format` and `npm run check`. CI runs the same checks, then a production build.
 - Fill out the PR template.
 - `main` is protected, and CI must pass before merging.
 - New architecturally significant decision? Add an ADR to [`docs/adr`](../docs/adr), don't only describe it in a PR.
