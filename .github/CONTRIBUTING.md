@@ -37,7 +37,7 @@ One branch per Jira ticket, named after the key (e.g. `TSL-48`). Small changes w
 
 ## Commits
 
-One squashed commit per ticket: `TSL-123 Past-tense summary`. Small changes with no ticket get a past-tense title only.
+Past-tense title, no body. Work on a ticket starts with its key: `TSL-123 Past-tense summary`. Split a PR into one commit per logical change.
 
 ## Pull requests
 
