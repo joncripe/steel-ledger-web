@@ -19,12 +19,12 @@ export default defineConfig(({ command, mode }) => {
 
   return {
     plugins: [react()],
-    // The hosted site's CSP blocks data: URIs, so never inline small assets.
+    // See https://github.com/joncripe/steel-ledger-infra/blob/main/docs/adr/0011-dns-and-static-web-hosting.md
     build: { assetsInlineLimit: 0 },
     test: {
       environment: "jsdom",
       env: { VITE_API_BASE_URL: "https://api.test" },
-      // React Testing Library only cleans up between tests if afterEach is global.
+      // See https://testing-library.com/docs/react-testing-library/api/#cleanup
       globals: true,
       unstubGlobals: true,
       coverage: {
