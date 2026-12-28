@@ -15,7 +15,7 @@ The web client for **The Steel Ledger**: React, Vite and TypeScript, served as s
 
 ## Conventions
 
-- Setup, commands, branches and commits: [CONTRIBUTING.md](./CONTRIBUTING.md)
+- Setup, commands, branches and commits: [CONTRIBUTING.md](./.github/CONTRIBUTING.md)
 - Each feature gets its own folder, `src/features/<name>/`. Only `src/routes.ts` imports from it.
 - `VITE_*` values end up in the public bundle. Never put a secret in one.
 - The hosted site's Content-Security-Policy is set in `steel-ledger-infra` (`modules/static-site`). It blocks inline scripts, `<style>` tags, `data:` URIs and requests to other hosts, and none of that shows up in local dev.
