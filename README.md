@@ -29,3 +29,7 @@ Built so far: a landing page, the API client, and deploys to every env. Google s
 PR → checks → merge to main → dev deploys → click to promote stage / prod
 
 PR checks: `oxlint` · `prettier` · `typecheck` · `vitest` · `build`
+
+## Built with AI
+
+I build this with Claude Code as a coding assistant. I make the design decisions, review the changes, and own the result. The reasoning is in the [decision records](docs/adr/).
