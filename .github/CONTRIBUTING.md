@@ -2,7 +2,7 @@
 
 ## Local setup
 
-Install the Node version in `package.json` under `engines`, then:
+Install the Node version in `package.json` under `devEngines`, then:
 
 ```
 npm ci
