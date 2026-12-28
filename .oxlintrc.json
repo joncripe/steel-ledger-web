@@ -1,12 +1,32 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
+  "plugins": ["react", "typescript", "oxc", "import"],
+  "jsPlugins": ["./lint/plugin.js"],
   "options": {
     "typeAware": true
   },
   "rules": {
     "react/rules-of-hooks": "error",
     "react/exhaustive-deps": "error",
-    "react/only-export-components": ["error", { "allowConstantExport": true }]
-  }
+    "react/only-export-components": ["error", { "allowConstantExport": true }],
+    "typescript/no-explicit-any": "error",
+    "import/no-cycle": "error",
+    "eslint/no-restricted-globals": [
+      "error",
+      { "name": "fetch", "message": "Use apiFetch from src/api.ts." }
+    ],
+    "eslint/no-restricted-properties": [
+      "error",
+      { "property": "fetch", "message": "Use apiFetch from src/api.ts." }
+    ],
+    "steel-ledger/comments": "error",
+    "steel-ledger/no-disable": "error",
+    "steel-ledger/feature-boundaries": "error"
+  },
+  "overrides": [
+    {
+      "files": ["src/api.ts", "src/api.test.ts"],
+      "rules": { "eslint/no-restricted-globals": "off" }
+    }
+  ]
 }
