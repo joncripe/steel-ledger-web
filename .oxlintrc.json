@@ -25,6 +25,16 @@
   },
   "overrides": [
     {
+      "files": ["**/*.{ts,tsx}"],
+      "rules": {
+        "typescript/no-unsafe-argument": "error",
+        "typescript/no-unsafe-assignment": "error",
+        "typescript/no-unsafe-call": "error",
+        "typescript/no-unsafe-member-access": "error",
+        "typescript/no-unsafe-return": "error"
+      }
+    },
+    {
       "files": ["src/api.ts", "src/api.test.ts"],
       "rules": { "eslint/no-restricted-globals": "off" }
     }

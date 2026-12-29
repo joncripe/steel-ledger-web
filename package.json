@@ -3,14 +3,19 @@
   "private": true,
   "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
-  "engines": {
-    "node": "^26.15.0"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.15.0",
+      "onFail": "error"
+    }
   },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b",
+    "check": "node lint/packages.js && npm run lint && npm run format:check && npm run typecheck && npm run test:coverage",
     "lint": "oxlint --deny-warnings",
     "format": "prettier --write . !.github/PULL_REQUEST_TEMPLATE.md",
     "format:check": "prettier --check . !.github/PULL_REQUEST_TEMPLATE.md",

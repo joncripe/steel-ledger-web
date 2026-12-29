@@ -2,7 +2,7 @@
 
 ## Local setup
 
-Install the Node version in `package.json` under `engines`, then:
+Install the Node version in `package.json` under `devEngines`, then:
 
 ```
 npm ci
@@ -18,15 +18,6 @@ In VS Code, Run and Debug has **App** and **Tests** entries, both with breakpoin
 ```powershell
 $env:VITE_API_BASE_URL = "https://api.dev.steelledger.app"
 npm run build
-```
-
-## Checks
-
-```
-npm run format
-npm run lint
-npm run typecheck
-npm test
 ```
 
 ## Deploys
@@ -46,10 +37,11 @@ One branch per Jira ticket, named after the key (e.g. `TSL-48`). Small changes w
 
 ## Commits
 
-One squashed commit per ticket: `TSL-123 Past-tense summary`. Small changes with no ticket get a past-tense title only.
+Past-tense title, no body. Work on a ticket starts with its key: `TSL-123 Past-tense summary`. Split a PR into one commit per logical change.
 
 ## Pull requests
 
+- Before pushing, run `npm run format` and `npm run check`. CI runs the same checks, then a production build.
 - Fill out the PR template.
 - `main` is protected, and CI must pass before merging.
 - New architecturally significant decision? Add an ADR to [`docs/adr`](../docs/adr), don't only describe it in a PR.

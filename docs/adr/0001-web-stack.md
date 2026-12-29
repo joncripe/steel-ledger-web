@@ -19,4 +19,4 @@ The web client is static files behind CloudFront, with a strict Content-Security
 
 - Each environment needs its own build, so prod gets a rebuild, not the files tested in stage. Nothing checks that stage ran the same commit first.
 - A missing or malformed API address fails the build. A valid but wrong one does not.
-- Oxlint has fewer plugins than ESLint.
+- Oxlint has fewer plugins than ESLint. Its support for custom rules is in alpha, so an upgrade may break ours.
