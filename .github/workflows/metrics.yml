@@ -19,7 +19,7 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: mostlybirds/chickadee/.github/workflows/publish-with-logs.yml@de72c80a107014c8a82ea2f5619faeee169a5176
+    uses: mostlybirds/chickadee/.github/workflows/publish-with-logs.yml@v1
     with:
       sections: |
         build-health
