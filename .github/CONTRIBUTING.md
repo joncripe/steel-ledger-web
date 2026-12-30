@@ -20,6 +20,22 @@ $env:VITE_API_BASE_URL = "https://api.dev.steelledger.app"
 npm run build
 ```
 
+## Screenshots
+
+Every PR that can change the site gets screenshots of each page at a phone and a desktop size, merged with `main`. Open the PR's Screenshots run from its checks and go to Summary, which links to the download. GitHub keeps them for 7 days, and they aren't needed to merge.
+
+To take the same screenshots locally:
+
+```
+npm run screenshots
+```
+
+They land in `screenshots/`, which git ignores. The first run downloads the browser that matches the pinned `playwright` version. Fonts differ between Windows and Linux, so only compare screenshots taken by GitHub.
+
+For a branch without a PR, use Actions → Screenshots → Run workflow and pick the branch. For any other commit, check it out in a second folder, run `npm ci` there and pass the folder: `npm run screenshots -- ../folder`.
+
+Pages come from `src/routes.ts`. A path with a parameter, like `/teams/:id`, is skipped with a warning. Screenshots always use the reduced motion setting.
+
 ## Deploys
 
 Merging to `main` deploys to [dev](https://dev.steelledger.app). For anything else, use Actions → CI → Run workflow:
