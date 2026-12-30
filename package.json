@@ -19,6 +19,7 @@
     "lint": "oxlint --deny-warnings",
     "format": "prettier --write . !.github/PULL_REQUEST_TEMPLATE.md",
     "format:check": "prettier --check . !.github/PULL_REQUEST_TEMPLATE.md",
+    "screenshots": "playwright install chromium --only-shell && node scripts/screenshots.js",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage"
   },
@@ -38,6 +39,7 @@
     "jsdom": "^31.3.0",
     "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.1.2000",
+    "playwright": "1.66.1",
     "prettier": "^3.10.3",
     "typescript": "~7.1.2",
     "vite": "^8.4.5",
