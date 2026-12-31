@@ -17,7 +17,6 @@ on:
 permissions:
   contents: read
 
-# One run per environment or PR. A newer run replaces one still waiting.
 concurrency:
   group: ci-${{ github.event_name == 'pull_request' && github.ref || inputs.environment || 'dev' }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -38,7 +37,7 @@ jobs:
         env:
           VITE_API_BASE_URL: ${{ inputs.environment == 'prod' && 'https://api.steelledger.app' || format('https://api.{0}.steelledger.app', inputs.environment || 'dev') }}
 
-      # The README's coverage badge reads this from the dev site.
+      # For the README's coverage badge
       - if: github.event_name == 'push'
         run: jq '{total}' coverage/coverage-summary.json > dist/coverage.json
 
@@ -49,7 +48,7 @@ jobs:
           path: dist
           if-no-files-found: error
 
-  # Separate job so npm packages never run with AWS access.
+  # See .github/CONTRIBUTING.md
   deploy:
     name: deploy
     needs: check
@@ -71,7 +70,7 @@ jobs:
           role-to-assume: arn:aws:iam::${{ vars.AWS_ACCOUNT_ID }}:role/steel-ledger-${{ env.ENVIRONMENT }}-web-deploy
           aws-region: us-east-1
 
-      # Assets first, so the new index.html never points at a missing file.
+      # See .github/CONTRIBUTING.md
       - name: Upload site
         run: |
           bucket="s3://steel-ledger-$ENVIRONMENT-web"
