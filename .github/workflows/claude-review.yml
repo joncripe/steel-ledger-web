@@ -1,4 +1,3 @@
-# The review itself (prompt, model, spending cap) lives in steel-ledger-infra.
 name: Claude review
 
 on:

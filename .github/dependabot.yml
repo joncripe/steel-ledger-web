@@ -1,4 +1,3 @@
-# Opens one PR a month to update the pinned GitHub Actions.
 version: 2
 updates:
   - package-ecosystem: github-actions
