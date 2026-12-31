@@ -9,7 +9,7 @@ The web client for **The Steel Ledger**: React, Vite and TypeScript, served as s
 - Project scope, repo map and contracts: [`steel-ledger-infra/docs/scope.md`](https://github.com/joncripe/steel-ledger-infra/blob/main/docs/scope.md)
 - Web decisions: [`docs/adr`](./docs/adr)
 - Hosting, hostnames and security headers: [infra ADR 0011](https://github.com/joncripe/steel-ledger-infra/blob/main/docs/adr/0011-dns-and-static-web-hosting.md)
-- Checks, comments and folder rules: [`steel-ledger-infra/docs/deterministic-checks.md`](https://github.com/joncripe/steel-ledger-infra/blob/main/docs/deterministic-checks.md)
+- Checks, comments and folder rules: [`steel-ledger-infra/docs/deterministic-guardrails.md`](https://github.com/joncripe/steel-ledger-infra/blob/main/docs/deterministic-guardrails.md)
 - Jira: project `TSL`, epic `TSL-40` (Web Portal MVP)
 
 ## Conventions
