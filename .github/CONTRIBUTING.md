@@ -61,7 +61,7 @@ Ticket work is one commit with the key and a brief title: `TSL-123 Brief title`.
 
 - Before pushing, run `npm run format` and `npm run check`. CI runs the same checks, then a production build.
 - Fill out the PR template.
-- Start the description with "In this PR I:" and a short list. `pebble / check` looks at that, the branch name, the commit titles and the comments in Terraform, Python and YAML files. Before pushing, run `npx "@mostlybirds/pebble@1.0.0-rc.1" rules`, which checks all but the description and needs Node.js 24 or newer. Keep its version the same as the one in `pebble.yml`.
+- Start the description with "In this PR I:" and a short list. `pebble / check` looks at that, the branch name, the commit titles and the comments in Terraform, Python and YAML files. Before pushing, run `npx "@mostlybirds/pebble@1.0.0" rules`, which checks all but the description and needs Node.js 24 or newer. Keep its version the same as the one in `pebble.yml`.
 - `main` is protected, and CI must pass before merging.
 - New architecturally significant decision? Add an ADR to [`docs/adr`](../docs/adr), don't only describe it in a PR.
 

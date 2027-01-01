@@ -11,4 +11,4 @@ jobs:
     name: description
     permissions:
       pull-requests: write
-    uses: mostlybirds/pebble/.github/workflows/description.yml@fb081267e1536d4da78387b011f73bb756801605 # v1.0.0-rc.1
+    uses: mostlybirds/pebble/.github/workflows/description.yml@29d0f6925901a7593e2999aac47a56073e58c7a2 # v1.0.0
